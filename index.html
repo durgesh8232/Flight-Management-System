@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viman - Book Your Trip</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <header id="header-placeholder"></header>
+
+    <!-- Main Hero Section with Search Form -->
+    <main class="main-background">
+        <div class="container">
+            <div class="row justify-content-center align-items-center" style="min-height: 70vh;">
+                <div class="col-lg-8">
+                    <div class="card p-4 search-card">
+                        <div class="card-body">
+                            <h1 class="card-title text-center mb-4">Find Your Perfect Flight</h1>
+                            <form id="search-form">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="from" class="form-label">From</label>
+                                        <input type="text" class="form-control" id="from" placeholder="e.g., Delhi" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="to" class="form-label">To</label>
+                                        <input type="text" class="form-control" id="to" placeholder="e.g., Mumbai" required>
+                                    </div>
+                                    <div class="col-md-12">
+                                        <label for="date" class="form-label">Departure Date</label>
+                                        <input type="date" class="form-control" id="date" required>
+                                    </div>
+                                </div>
+                                <div class="d-grid mt-4">
+                                    <button type="submit" class="btn btn-primary btn-lg">Search Flights</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Featured Routes Section -->
+    <section class="container my-5">
+        <h2 class="text-center mb-2">Save on your journey</h2>
+        <p class="text-center text-muted mb-4">Explore these routes with lower fares</p>
+        <div id="featured-routes-container" class="row g-4">
+            <!-- Featured flight cards will be injected here by JavaScript -->
+        </div>
+    </section>
+
+    <!-- How to Book Section - UPDATED WITH ALL 5 STEPS -->
+    <section class="container my-5 py-5 bg-light rounded-4">
+        <h2 class="text-center fw-bold mb-5">How to Book Flights on Viman</h2>
+        <div class="row text-center g-4">
+            <!-- Step 1 -->
+            <div class="col-lg col-md-6">
+                <div class="step-icon text-primary mb-3"><i class="bi bi-cursor-fill"></i></div>
+                <h5 class="fw-bold">1. Enter Travel Details</h5>
+                <p class="text-muted small">Select your departure and arrival locations, travel dates, and number of passengers.</p>
+            </div>
+            <!-- Step 2 -->
+            <div class="col-lg col-md-6">
+                <div class="step-icon text-primary mb-3"><i class="bi bi-filter-circle-fill"></i></div>
+                <h5 class="fw-bold">2. Compare Options</h5>
+                <p class="text-muted small">Browse through available airlines, fares, and schedules to find what works for you.</p>
+            </div>
+            <!-- Step 3 -->
+            <div class="col-lg col-md-6">
+                <div class="step-icon text-primary mb-3"><i class="bi bi-hand-index-thumb-fill"></i></div>
+                <h5 class="fw-bold">3. Select the Best Flight</h5>
+                <p class="text-muted small">Choose the flight that best fits your budget and timing requirements with just one click.</p>
+            </div>
+            <!-- Step 4 -->
+            <div class="col-lg col-md-6">
+                <div class="step-icon text-primary mb-3"><i class="bi bi-credit-card-2-front-fill"></i></div>
+                <h5 class="fw-bold">4. Complete the Booking</h5>
+                <p class="text-muted small">Enter passenger details, apply any offers, and make a secure payment to finalize your trip.</p>
+            </div>
+            <!-- Step 5 -->
+            <div class="col-lg col-md-12">
+                <div class="step-icon text-primary mb-3"><i class="bi bi-patch-check-fill"></i></div>
+                <h5 class="fw-bold">5. Receive Confirmation</h5>
+                <p class="text-muted small">Get your e-ticket and all travel details sent directly to your inbox immediately after booking.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <footer id="footer-placeholder"></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
+

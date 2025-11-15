@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Flights - Viman</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100 bg-light">
+    <header id="header-placeholder"></header>
+
+    <main class="container my-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+             <h2 id="results-title">Available Flights</h2>
+             <a href="index.html" class="btn btn-outline-primary">New Search</a>
+        </div>
+        <div id="results-container">
+            <div class="text-center" id="loader">
+                <div class="spinner-border text-primary" role="status">
+                    <span class="visually-hidden">Loading...</span>
+                </div>
+                <p class="mt-2">Searching for flights...</p>
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer-placeholder"></footer>
+
+    <!-- Booking Modal (Fully Updated for Dynamic Passengers) -->
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="bookingModalLabel">Enter Passenger Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="booking-form">
+                        <input type="hidden" id="flightId">
+                        <div class="row">
+                            <!-- Class Selection -->
+                            <div class="col-md-6 mb-3">
+                                <label for="classType" class="form-label">Select Class</label>
+                                <select class="form-select" id="classType">
+                                    <option value="Economy" selected>Economy</option>
+                                    <option value="Business">Business</option>
+                                </select>
+                            </div>
+                            <!-- Number of Passengers -->
+                            <div class="col-md-6 mb-3">
+                                <label for="passengerCount" class="form-label">Number of Passengers</label>
+                                <input type="number" class="form-control" id="passengerCount" value="1" min="1" max="10" required>
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <!-- Primary Contact Email -->
+                        <div class="mb-3">
+                            <label for="primaryPassengerEmail" class="form-label">Contact Email</label>
+                            <input type="email" class="form-control" id="primaryPassengerEmail" placeholder="Email for e-ticket" required>
+                        </div>
+                        
+                        <!-- Dynamic Passenger Forms Container -->
+                        <div id="passenger-forms-container">
+                            <!-- Passenger name fields will be injected here by JavaScript -->
+                        </div>
+
+                        <div class="modal-footer mt-3">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                            <button type="submit" class="btn btn-primary">Proceed to Payment</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
+
